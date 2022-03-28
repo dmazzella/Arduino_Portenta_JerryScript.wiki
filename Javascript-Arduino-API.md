@@ -13,9 +13,7 @@ for(let i = 0; i < 10; i++)
 # Digital Pins With Interrupts
 
 ```javascript
-function blink() {
- digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN)); 
-}
+function blink() { digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN)); }
 
 var interruptPin = 14;
 pinMode(interruptPin, INPUT_PULLUP);
