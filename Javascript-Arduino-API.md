@@ -1,7 +1,6 @@
 
 # Write a HIGH or a LOW value to a digital pin.
 
-## Example Code
 ```javascript
 pinMode(LED_BUILTIN, OUTPUT);
 for(let i = 0; i < 10; i++)
@@ -13,7 +12,6 @@ for(let i = 0; i < 10; i++)
 
 # Digital Pins With Interrupts
 
-## Example Code
 ```javascript
 function blink() {
  digitalWrite(LED_BUILTIN, !digitalRead(LED_BUILTIN)); 
